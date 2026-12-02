@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>NeuDash</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div id="neutralinoapp">
+      <h1>NeuDash</h1>
+      <p class="subtitle">System Dashboard</p>
+      <div id="info">
+        <div class="card" id="ram-card">
+          <div class="card-label">RAM</div>
+          <div class="card-value" id="ram-value">Loading...</div>
+          <div class="bar-bg"><div class="bar-fill" id="ram-bar"></div></div>
+        </div>
+        <div class="card" id="os-card">
+          <div class="card-label">Computer</div>
+          <div class="card-value" id="os-value">Loading...</div>
+        </div>
+        <div class="card" id="display-card">
+          <div class="card-label">Displays</div>
+          <div class="card-value" id="display-value">Loading...</div>
+        </div>
+      </div>
+      <div id="actions">
+        <button onclick="openDocs()">Docs</button>
+        <button onclick="openTutorial()">Tutorial</button>
+      </div>
+    </div>
+    <script src="/js/neutralino.js"></script>
+    <script src="/js/main.js"></script>
+  </body>
+</html>
